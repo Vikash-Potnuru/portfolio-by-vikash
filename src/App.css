@@ -1,0 +1,46 @@
+.app {
+  overflow: hidden;
+}
+
+.section {
+  width: min(1120px, 90%);
+  margin: 0 auto;
+  padding: 100px 0;
+  scroll-margin-top: 82px;
+}
+
+.section-heading {
+  margin-bottom: 42px;
+}
+
+.section-kicker {
+  color: var(--orange);
+  font-size: .78rem;
+  font-weight: 800;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+}
+
+.section-title {
+  margin-top: 10px;
+  font-size: clamp(2rem, 4vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -.045em;
+}
+
+.section-title span {
+  color: var(--orange);
+}
+
+.section-description {
+  max-width: 650px;
+  margin-top: 14px;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+@media (max-width: 700px) {
+  .section {
+    padding: 72px 0;
+  }
+}

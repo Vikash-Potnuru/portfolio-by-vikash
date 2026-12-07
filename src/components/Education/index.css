@@ -1,0 +1,48 @@
+.education-section {
+  border-top: 1px solid var(--border);
+}
+
+.education-section .vertical-timeline {
+  margin-top: 20px;
+}
+
+.education-section .vertical-timeline-element-content {
+  border-radius: 10px;
+  padding: 22px 24px;
+}
+
+.education-section .vertical-timeline-element-date {
+  color: var(--orange-light);
+  font-size: .85rem;
+}
+
+.education-section .vertical-timeline-element-title {
+  font-family: "Space Grotesk",sans-serif;
+  font-size: 1.1rem;
+  line-height: 1.4;
+}
+
+.education-section .vertical-timeline-element-subtitle {
+  margin-top: 8px;
+  color: #b5b5bd;
+  font-size: .9rem;
+  font-weight: 500;
+}
+
+.education-result {
+  margin-top: 14px;
+  color: var(--orange-light);
+  font-size: .82rem;
+  font-weight: 700;
+}
+
+.education-icon {
+  font-size: 1.1rem;
+  font-weight: 900;
+}
+
+@media only screen and (max-width:1169px) {
+  .education-section .vertical-timeline-element-date {
+    color: #b5b5bd;
+  }
+}

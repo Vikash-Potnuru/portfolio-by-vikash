@@ -1,0 +1,137 @@
+.contact-section {
+  border-top: 1px solid var(--border);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: .8fr 1.2fr;
+  gap: 65px;
+}
+
+.contact-details h3 {
+  font-family: "Space Grotesk",sans-serif;
+  font-size: 1.45rem;
+}
+
+.contact-details>p {
+  margin: 13px 0 28px;
+  color: var(--muted);
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.contact-detail {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 20px;
+}
+
+.contact-detail-icon {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  color: var(--orange);
+  background: rgba(255,122,36,.1);
+  border: 1px solid rgba(255,122,36,.2);
+  border-radius: 8px;
+  font-weight: 800;
+}
+
+.contact-detail small,.contact-detail strong {
+  display: block;
+}
+
+.contact-detail small {
+  color: var(--muted);
+  font-size: .72rem;
+}
+
+.contact-detail strong {
+  margin-top: 4px;
+  font-size: .85rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.contact-detail:hover strong {
+  color: var(--orange-light);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 17px;
+  padding: 26px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.contact-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  color: #d6d6dc;
+  font-size: .78rem;
+  font-weight: 600;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.contact-form input,.contact-form textarea {
+  width: 100%;
+  padding: 13px 14px;
+  color: white;
+  background: #101013;
+  border: 1px solid #303036;
+  border-radius: 6px;
+  outline: none;
+  font-size: .82rem;
+  resize: vertical;
+}
+
+.contact-form input:focus,.contact-form textarea:focus {
+  border-color: var(--orange);
+}
+
+.contact-form input::placeholder,.contact-form textarea::placeholder {
+  color: #686872;
+}
+
+.form-submit {
+  width: fit-content;
+}
+
+.form-error {
+  color: #ff9b9b;
+  font-size: .8rem;
+}
+
+.form-note {
+  color: #85858f;
+  font-size: .7rem;
+  line-height: 1.5;
+}
+
+@media(max-width:800px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+}
+
+@media(max-width:520px) {
+  .contact-form {
+    padding: 19px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

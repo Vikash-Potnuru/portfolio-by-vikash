@@ -1,0 +1,103 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(11,11,13,.9);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(16px);
+}
+
+.nav-container {
+  width: min(1120px,90%);
+  min-height: 76px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-family: "Space Grotesk",sans-serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -.06em;
+}
+
+.nav-logo span {
+  color: var(--orange);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.nav-links a {
+  color: #c3c3c9;
+  font-size: .86rem;
+  transition: color .2s;
+}
+
+.nav-links a:hover {
+  color: var(--orange-light);
+}
+
+.nav-links .nav-contact {
+  padding: 11px 17px;
+  color: #111;
+  background: var(--orange);
+  border-radius: 7px;
+  font-weight: 700;
+}
+
+.menu-button {
+  display: none;
+  width: 40px;
+  height: 40px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.menu-button span {
+  display: block;
+  width: 18px;
+  height: 2px;
+  margin: 4px auto;
+  background: white;
+}
+
+@media(max-width:850px) {
+  .menu-button {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 76px;
+    left: 0;
+    right: 0;
+    display: none;
+    padding: 20px 5%;
+    background: #111114;
+    border-bottom: 1px solid var(--border);
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+  }
+
+  .nav-links.nav-open {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 13px 0;
+  }
+
+  .nav-links .nav-contact {
+    margin-top: 10px;
+    padding: 12px;
+    text-align: center;
+  }
+}
